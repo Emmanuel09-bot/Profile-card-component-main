@@ -1,0 +1,72 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-image: url(bg-pattern-top.svg);
+    background-color: hsl(185, 75%, 39%);
+    min-height: 100vh;
+    min-width: 100vh;
+}
+main {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    width: 24%;
+    border-radius: 20px;
+    height: 325px;
+    overflow: hidden;
+    justify-content: flex-start;
+    background-color: hsl(225, 10%, 92%);
+    background-image: url(bg-pattern-card.svg);
+    background-repeat: no-repeat;
+}
+img {
+    border-radius: 50%;
+    position: relative;
+    left: 105px;
+    top: 70px;
+    border: 4px solid white;
+}
+.combine{
+    position: relative;
+    top: 135px;
+    right: -2px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.victor {
+    
+}
+.london {
+    
+}
+.crest {
+    color: hsl(227, 10%, 46%);
+}
+.line {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    align-content: center;
+    width: 100%;
+    height: auto;
+}
+.wet{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    padding-top: 45px;
+    margin-top: 80px;
+    border-top: 1px solid hsl(227, 10%, 46%);
+}
